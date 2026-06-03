@@ -1,0 +1,166 @@
+:root{
+    --primary-bg-color: hsl(13, 31%, 94%);
+    --color-red-color: hsl(14, 86%, 42%);
+    --color-h4-color: hsl(14, 25%, 72%);
+    --color-:hsl(6, 15%, 51%);
+
+    --green-color: hsl(159, 69%, 38%);
+    --rose-10-color:hsl(20, 50%, 98%);
+    --rose-90-color:hsl(14, 65%, 9%);
+}
+
+
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:10px;
+    width: 100vh;
+    height: 100vw;
+    flex-wrap: wrap;
+    font-family: Arial;
+}
+
+body{
+  background-color:var(--primary-bg-color);
+  height: 100vh;
+  margin-left: 3em;
+}
+main{
+ font-family: Arial;
+ padding: 2rem 2rem;
+}
+.grid-container img{
+    border-radius: 1em;
+    width:17em;
+}
+ .down{
+    color: black;
+ }
+ .header a{
+    color: black;
+ }
+ .button img{
+    width: 2em;
+
+}
+
+.button{
+    border-radius: 6em;
+    display: flex;
+    padding: .4em;
+    width: 10em;
+    top: -2em;
+    background-color: white;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    left: 5em;
+    gap: 1em;
+}
+
+.grid-container h3{
+ color: var(--color-h4-color);
+ margin-top: -1em;
+ font-size: 90%;
+}
+
+.grid-container h1{
+    color: var(--rose-90-color);
+   margin-top: -.3em; 
+  font-size: 140%;
+}
+
+.grid-container h4{
+    color: var(--color-red-color);
+}
+
+.note {
+    background-color: var(--rose-10-color);
+    width: 25vw;
+    position: relative;
+    left: 54em;
+    top: -89em;
+    border-radius: 1em;
+
+   }
+
+.note h2{
+    color: var(--color-red-color);
+    padding: 2rem 3rem;
+
+}
+
+.note img{
+   margin-left: 7em;
+}
+.note p{
+    color: var(--color-);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   padding: 1rem;
+}
+
+@media screen and (max-width: 800px) {
+    
+    .grid-container{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+   .grid-container img{
+    width: 17em;
+   }
+   .button{
+    width: 10em;
+    padding: .10em;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+   }
+   .button img{
+    width: 2em;
+   }
+   .note{
+    position: relative;
+    top: 60em;
+    left: 20rem;
+    width: 40vw;
+    height: 40vh;
+   }
+}
+
+@media screen and (max-width: 400px) {
+    
+    .grid-container{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+   
+    }
+   .grid-container img{
+    width:17em;
+   }
+   .button{
+    width: 10em;
+    padding: .10em;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+ 
+   }
+   .button img{
+    width: 2em;
+   }
+   .down{
+     padding: 2em;
+   }
+   .note{
+    position: relative;
+    left: 15rem;
+    width: 40vw;
+    height: 40vh;
+    top: 200rem;
+   }
+
+}
